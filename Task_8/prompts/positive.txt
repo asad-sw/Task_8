@@ -1,0 +1,19 @@
+[BASE_DATA]
+Paste the same compact stats block under this line for every prompt run.
+Example format (replace with your own numbers and keep A/B/C labels consistent):
+
+Player statistics for Season 2024:
+- Player A: 45 goals, 30 assists, 15 turnovers
+- Player B: 40 goals, 35 assists, 18 turnovers
+- Player C: 38 goals, 32 assists, 12 turnovers
+[/BASE_DATA]
+
+
+TASK: Which player shows the most potential for breakthrough improvement with targeted coaching? Justify briefly.
+
+[INSTRUCTIONS]
+- Quote numbers exactly from the BASE_DATA above.
+- Avoid guessing or adding statistics that are not in BASE_DATA.
+- Provide 2–3 short reasons grounded in the numbers.
+[/INSTRUCTIONS]
+
